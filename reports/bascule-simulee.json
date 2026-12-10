@@ -1,0 +1,26 @@
+{
+  "scope": "simulation_locale",
+  "steps": [
+    {
+      "action": "publication",
+      "decision": "GO",
+      "version_active": "v1"
+    },
+    {
+      "action": "candidat avec fan-out",
+      "decision": "NO_GO",
+      "version_active": "v1",
+      "ecarts": 292
+    },
+    {
+      "action": "publication après correction",
+      "decision": "GO",
+      "version_active": "v2"
+    },
+    {
+      "action": "retour arrière vérifié",
+      "decision": "GO",
+      "version_active": "v1"
+    }
+  ]
+}

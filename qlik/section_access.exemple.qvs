@@ -1,0 +1,22 @@
+// Exemple à adapter aux identités d'un tenant de test. Utiliser une copie de l'application.
+// Les 4 adresses example.invalid sont fictives. Ce script n'est pas activé dans la démo publique.
+// Ajouter ce bloc avant charger_csv.qvs. L'alias de la clé pour la table de fait est donné à la fin.
+
+SECTION ACCESS;
+Autorisation:
+LOAD * INLINE [
+ACCESS,USER.EMAIL,CAISSE_ACCES
+ADMIN,ADMIN.RECETTE@EXAMPLE.INVALID,CAISSE NORD
+ADMIN,ADMIN.RECETTE@EXAMPLE.INVALID,CAISSE CENTRE
+ADMIN,ADMIN.RECETTE@EXAMPLE.INVALID,CAISSE LITTORAL
+USER,ANALYSTE.NORD@EXAMPLE.INVALID,CAISSE NORD
+USER,ANALYSTE.CENTRE@EXAMPLE.INVALID,CAISSE CENTRE
+USER,ANALYSTE.SIEGE@EXAMPLE.INVALID,CAISSE NORD
+USER,ANALYSTE.SIEGE@EXAMPLE.INVALID,CAISSE CENTRE
+USER,ANALYSTE.SIEGE@EXAMPLE.INVALID,CAISSE LITTORAL
+];
+SECTION APPLICATION;
+
+// Ajouter `Upper(Text(Caisse)) as CAISSE_ACCES` à la liste de champs du LOAD KPI_IARD.
+// La clé est une valeur dérivée de la caisse métier. Ne donner aux utilisateurs
+// ni accès aux CSV/QVD sources, ni droits d'édition sur l'application de recette.

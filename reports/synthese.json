@@ -1,0 +1,25 @@
+{
+  "snapshot": "2026-01-31",
+  "snapshots": [
+    "2025-12-31",
+    "2026-01-31"
+  ],
+  "generated_at": "2026-12-10T04:57:24.747204+00:00",
+  "payload_sha256": "30ee39cf0dd7488c6d5656ceb4d799da54e27eeb7e2cf81762d38498e785738c",
+  "summary": {
+    "tested": 2427,
+    "passed": 2427,
+    "failed": 0,
+    "scenarios": 40,
+    "export_rows": 216
+  },
+  "source_rows": {
+    "contrats": 1750,
+    "sinistres": 660,
+    "reglements": 503
+  },
+  "local_ms": {
+    "transformation_python": 177.944,
+    "reference_sqlite": 266.673
+  }
+}

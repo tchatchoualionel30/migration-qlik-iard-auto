@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Primes acquises (€)",
+    "expression": "If(Count(DISTINCT Arrete)=1, Sum(PrimeAcquiseCentimes)/100)"
+  },
+  {
+    "label": "Sinistres déclarés",
+    "expression": "If(Count(DISTINCT Arrete)=1, Sum(Sinistres))"
+  },
+  {
+    "label": "Règlements (€)",
+    "expression": "If(Count(DISTINCT Arrete)=1, Sum(PaiementsCentimes)/100)"
+  },
+  {
+    "label": "Charge observée (€)",
+    "expression": "If(Count(DISTINCT Arrete)=1, Sum(ChargesCentimes)/100)"
+  },
+  {
+    "label": "Ratio S/P observé",
+    "expression": "If(Count(DISTINCT Arrete)=1, If(Sum(PrimeAcquiseCentimes)>0, Sum(ChargesCentimes)/Sum(PrimeAcquiseCentimes)))"
+  },
+  {
+    "label": "Fréquence pour 100 véhicules-années",
+    "expression": "If(Count(DISTINCT Arrete)=1, If(Sum(JoursCouverts)>0, 100*365*Sum(Sinistres)/Sum(JoursCouverts)))"
+  },
+  {
+    "label": "Dossiers ouverts",
+    "expression": "If(Count(DISTINCT Arrete)=1, Sum(SinistresOuverts))"
+  },
+  {
+    "label": "Délai moyen de clôture (jours)",
+    "expression": "If(Count(DISTINCT Arrete)=1, If(Sum(SinistresClos)>0, Sum(DelaiClotureJours)/Sum(SinistresClos)))"
+  }
+]

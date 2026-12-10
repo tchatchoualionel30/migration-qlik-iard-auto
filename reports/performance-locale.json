@@ -1,0 +1,21 @@
+{
+  "polices_simulees_hors_cas_demo": 1500,
+  "repetitions": 15,
+  "rows": 216,
+  "sources": {
+    "contrats": 1750,
+    "sinistres": 660,
+    "reglements": 503
+  },
+  "metrics_ms": {
+    "transformation_python": {
+      "mediane": 105.87,
+      "p95": 137.95
+    },
+    "reference_sqlite": {
+      "mediane": 153.47,
+      "p95": 178.48
+    }
+  },
+  "perimetre": "Mesure locale des deux chemins à partir des entrées en mémoire. SQLite inclut le chargement de la base en mémoire. Mesure hors Qlik."
+}

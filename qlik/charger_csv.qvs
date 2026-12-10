@@ -1,0 +1,22 @@
+SET ThousandSep=' ';
+SET DecimalSep='.';
+SET MoneyThousandSep=' ';
+SET MoneyDecimalSep='.';
+SET DateFormat='YYYY-MM-DD';
+
+KPI_IARD:
+LOAD
+    Text(Arrete) as Arrete,
+    Text(Mois) as Mois,
+    Text(Caisse) as Caisse,
+    Text(Garantie) as Garantie,
+    JoursCouverts,
+    PrimeAcquiseCentimes,
+    Sinistres,
+    PaiementsCentimes,
+    ProvisionCentimes,
+    ChargesCentimes,
+    SinistresClos,
+    DelaiClotureJours,
+    SinistresOuverts
+FROM [lib://DataFiles/kpis_iard.csv] (txt, utf8, embedded labels, delimiter is ',', msq);

@@ -1,0 +1,7 @@
+__pycache__/
+.sandbox/
+.release/
+.venv/
+.env
+*.pem
+*.key

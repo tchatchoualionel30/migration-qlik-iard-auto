@@ -1,0 +1,8 @@
+// Exécuter après charger_csv.qvs, dans une application de préparation distincte.
+// Vérifier le fichier QVD en recette avant de modifier la connexion de consommation.
+STORE KPI_IARD INTO [lib://DataFiles/kpi_iard_release.qvd] (qvd);
+
+// Dans l'application de consommation, charger les champs directement, sans
+// transformation, pour que le moteur puisse optimiser le chargement du QVD.
+// KPI_IARD:
+// LOAD * FROM [lib://DataFiles/kpi_iard_release.qvd] (qvd);
